@@ -1,4 +1,6 @@
-Welcome to the ecard-generator wiki!  This is an ecard for 2016 to spread the idea of peace in the world. ![peace gif](http://thereddoorgallery.org/wp-content/uploads/2015/12/PeaceG.gif)
+Welcome to the ecard-generator wiki!  This is an ecard for 2016 to spread the idea of peace in the world. 
+
+![peace gif](http://thereddoorgallery.org/wp-content/uploads/2015/12/PeaceG.gif)
 
 this is the first draught and we will be developing it with stars that fade in.
 
